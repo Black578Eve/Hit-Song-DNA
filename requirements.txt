@@ -1,3 +1,4 @@
+kmeans
 streamlit
 pandas
 plotly

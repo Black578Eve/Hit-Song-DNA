@@ -1,4 +1,4 @@
-kmeans
+scikit-learn
 streamlit
 pandas
 plotly

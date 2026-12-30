@@ -64,4 +64,4 @@ valence = st.slider("Valence (happiness)", 0.0, 1.0, 0.5)
 if st.button("🎶 Find Mood"):
     group = model.predict([[dance, energy, valence]])[0]
     st.success(f"Your song mood is: {names[group]}")
-    st.progress(float(group))
+    
